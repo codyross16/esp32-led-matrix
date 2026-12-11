@@ -1,6 +1,10 @@
 # ESP32 LED Matrix
 
-Custom ESP32-S3 PCB with an 8x8 addressable LED matrix and push buttons, designed in KiCad and assembled by JLCPCB. Built to play simple one-button games like the Chrome Dino game.
+Custom ESP32-S3 PCB with an 8x8 addressable LED matrix and push buttons, designed in KiCad and assembled by JLCPCB. Built to play simple one-button games like flappy bird.
+
+![Flappy Bird running on the LED matrix](images/flappy-bird.jpg)
+
+![Assembled v2.0 board](images/board-top.jpg)
 
 ![Board render](docs/board-3d.png)
 
